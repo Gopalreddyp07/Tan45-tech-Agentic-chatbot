@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TAN45Tech AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="search-container">
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search something...">
+       <button onclick="searchFunction()">Ai Suite</button>
+    </div>
+    <!-- Result Area -->
+    <div class="results">
+
+        <!-- Permanent Buttons Area -->
+        <div class="result-header">
+            <div class="result-actions" id="buttonArea">
+                <button class="action-btn" onclick="chatbot('all jobs')">Jobs</button>
+                <button class="action-btn" onclick="chatbot('learning')">Learning</button>
+                <button class="action-btn" onclick="chatbot('all business')">Business</button>
+                <button class="action-btn" onclick="chatbot('best place')">Travel</button>
+                <button class="action-btn" onclick="chatbot('events')">Events</button>
+                <button class="action-btn" onclick="openTan45Menu('Can you give me the summary of tan45 tech?')">
+                    Tan45tech
+                </button>
+            </div>
+             <!-- TAN45 SUB BUTTONS -->
+            <div id="tan45Menu" style="display:none;">
+                 <button class="action-btn"
+                    onclick="chatbot('Can you give me the summary of tan45 tech?')">
+                     Tan45tech
+                 </button>
+                <button class="action-btn"
+                    onclick="chatbot('Tell me about services of Tan45 Tech')">
+                    Services
+                </button>
+
+                <button class="action-btn"
+                    onclick="chatbot('Clients of Tan45 Tech?')">
+                    Clients
+                </button>
+                 <button class="action-btn"
+                    onclick="chatbot('Tell me about products of Tan45 Tech')">
+                    Products
+                </button>
+
+                <button class="action-btn" onclick="goBack()">⬅ Back</button>
+            </div>
+        </div>
+
+        <div id="resultArea"></div>
+
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+</html>

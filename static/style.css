@@ -1,0 +1,123 @@
+body {
+
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: center;      /* vertical center */
+
+    height: 100vh;            /* full screen height */
+    margin: 0;
+}
+
+/* Search Container */
+.search-container {
+    width: 531px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    border-radius: 50px;
+    overflow: hidden;
+    background: #e3e8f0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    padding: 15px 20px;
+    font-size: 16px;
+    outline: none;
+    background: transparent;
+}
+
+.search-box button {
+    border: none;
+    padding: 0 25px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(135deg, #513ECF, #E22AA7);
+}
+
+/* Results Box */
+.results {
+     display: flex;
+    flex-direction: column;
+     width: 100%;
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* Header Buttons */
+.result-header {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 15px;
+}
+
+.result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Action Buttons */
+.action-btn {
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    flex-wrap: wrap;
+    font-size: 11px;
+    color: white;
+    background: linear-gradient(135deg, #513ECF, #E22AA7);
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    opacity: 0.85;
+}
+
+/* Result Content */
+.result-content {
+    padding: 15px;
+    background: #f2f2f2;
+    border-radius: 10px;
+}
+.dynamic-btn {
+    margin: 6px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #6a11cb, #e22aa7);
+    color: white;
+}
+#buttonArea {
+    margin-bottom: 20px;
+}
+
+#resultArea {
+     max-height: 400px;
+    overflow-y: auto;
+}
+.ai-message {
+   padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+    line-height: 1.6;
+    /* background: #ffffff;
+    padding: 14px 18px;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    max-width: 100%;
+    word-wrap: break-word; */
+}

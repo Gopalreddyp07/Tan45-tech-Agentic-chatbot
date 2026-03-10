@@ -1,0 +1,14 @@
+langchain
+langgraph
+langchain_community
+langchain_core
+langchain_groq
+langchain_openai
+langchain-text-splitters
+python-dotenv
+faiss-cpu
+nest_asyncio
+tavily-python
+beautifulsoup4
+fastapi
+uvicorn
